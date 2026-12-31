@@ -10,15 +10,13 @@
 
 ## About
 
-I enjoy understanding how systems behave under the surface, and I'm currently building a QA automation portfolio using Python and Playwright to put that into practice.
+I'm a third-year MSci Computer Science student at the University of Exeter, interested in using data and careful testing to support better decisions and more reliable software. I work mainly in Python, across spatial data science and test automation.
 
-I've led QA in team projects: reviewing requirements from a QA perspective before development began, designing manual and automated tests with pytest and Django's testing framework, and flagging usability concerns alongside strict defect identification, from validating access control in Django to testing multithreaded Java programs with JUnit for concurrency bugs. In individual projects, I've focused on refining user flows, improving accessibility, and ensuring stable performance across devices and themes, including debugging UI issues in Flutter.
+On the data side, I've used GeoPandas, OSMnx and Python's data stack to map green-space distribution across Exeter's wards, comparing measures to see how the choice of metric can change an analysis's conclusions. My dissertation, currently in progress, looks at how fairly people can reach everyday services in English cities. I'm applying a published method for measuring amenity access to eight cities using OpenStreetMap and Census data, extending it with street-network travel distances and, as a stretch goal, a measure based on the distance to the third nearest amenity in each category, then comparing the results with deprivation data to see which areas are better and worse served.
 
-Alongside this, I have experience in data science and geospatial analysis, using GeoPandas and Python's data stack (pandas, NumPy, Matplotlib, scikit-learn) to work with public datasets.
+On the QA side, I enjoy understanding how systems behave under the surface. I led quality assurance for a team Django project, working from a prioritised requirements table to write around 80 automated tests and 10 end-to-end manual tests, and I've tested multithreaded Java programs with JUnit to find concurrency bugs. Over the summer, I also built a self-directed QA automation portfolio with Python and Playwright, covering UI and API testing, GitHub Actions and exploratory testing.
 
-During my internship at Whitestein Technologies, I reviewed RESTful API documentation and contributed to best-practice guidelines — work that sharpened how I think about documenting systems clearly for other developers, not just building them.
-
-I'm motivated by creating software that is reliable, accessible, and genuinely helpful, especially in public-sector and community-focused contexts, and I enjoy bringing a quality-driven, user-centred mindset to collaborative work.
+I enjoy working in teams. I was selected for the Grand Challenges final showcase, completed a work experience placement at Whitestein Technologies, and lead university societies as a committee member. I'm looking for Summer 2027 internships in data science and QA, especially in public-sector and community-focused organisations.
 
 <br>
 
